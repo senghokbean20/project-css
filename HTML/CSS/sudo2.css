@@ -1,0 +1,15 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+
+input{
+    border: 2px solid pink;
+}
+
+input:focus{
+    outline: none;
+    border: 3px solid orangered;
+}

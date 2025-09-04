@@ -1,0 +1,32 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile{
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background-image: url(https://media.architecturaldigest.com/photos/638a5c36e101fedaad293dc2/16:9/w_2560%2Cc_limit/GettyImages-1443064180.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.profile>.status{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: rgb(23, 225, 23);
+    position: absolute;
+    left: 390px;
+    top: 350px;
+}

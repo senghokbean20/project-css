@@ -1,0 +1,109 @@
+* {
+        box-sizing: border-box;
+        margin: 0% auto;
+    }
+
+    .container {
+        width: 500px;
+        height: 700px;
+        background-color: #bd9292;
+        padding: 14px;
+        display: flex;
+        flex-wrap: wrap;
+
+        gap: 10px;
+
+    }
+
+    .container>.top {
+        width: 100%;
+        height: 20%;
+        /* background-color: blue; */
+        display: flex;
+        justify-content: space-between;
+
+    }
+
+    .container>.top>.left {
+        width: 35%;
+        height: 100%;
+        background-color: rgb(217, 39, 113);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container .top>.right {
+        width: 63%;
+        height: 100%;
+        background-color: rgb(216, 42, 115);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container>.center {
+        width: 100%;
+        height: 39%;
+        /* background-color: gray; */
+        display: flex;
+        justify-content: space-between;
+
+    }
+
+    .container>.center>.lefts {
+        width: 60%;
+        height: 100%;
+        background-color: rgb(213, 39, 111);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .container>.center>.rights {
+        width: 38%;
+        height: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 11px;
+        /* background-color: rgb(122, 69, 188); */
+
+    }
+
+    .container>.center>.rights .top {
+        width: 100%;
+        height: 39%;
+        background-color: rgb(222, 43, 118);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+
+    }
+
+    .container>.center>.rights .buttom {
+        width: 100%;
+        height: 58%; 
+        background-color: rgb(210, 49, 116);
+        /* margin-top: 8px; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .container>.buttom {
+        width: 100%;
+        height: 39%;
+        background-color: rgb(217, 48, 118);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    i {
+        color: white;
+        font-size: 25px;
+    }

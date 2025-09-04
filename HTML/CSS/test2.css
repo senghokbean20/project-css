@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+    margin: 0% auto;
+    background: brown;
+}
+
+.contain{
+    width: 250px;
+    height: 350px;
+    background-color: gray;
+    padding: 10;
+    
+    
+
+}
+
+.top{
+    width: 250px;
+    height: 200px;
+    background-color: black;
+    display: flex;
+    justify-items: center;
+    max-width: 100;
+}
+
+
+
+.contain>.top>.img{
+    width: 50;
+    height: 100;
+}

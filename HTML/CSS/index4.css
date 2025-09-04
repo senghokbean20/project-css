@@ -1,0 +1,39 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(82, 196, 196);
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+}
+
+.contain{
+    width: 800px;
+    height: 70vh;
+    background-color: rgb(176, 243, 243);
+    border-radius: 12px;
+    border: solid black;
+    display: flex;
+    
+    
+    
+}
+
+.top{
+    width: 100%;
+    height: 150px;
+    background-color: orangered;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+

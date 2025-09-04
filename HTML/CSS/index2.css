@@ -1,0 +1,124 @@
+*{
+    box-sizing: border-box;
+    margin: 0% ;
+    padding: 0%;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color:bisque;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.container>.top{
+    width: 800px;
+    height: 100vh;
+    background-color:antiquewhite;
+    border: 2px solid black;
+    
+   
+}
+
+.container>.top>.card{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 10px;
+
+
+}
+
+.container>.top>.card>.box{
+    width: 60%;
+    height: 100%;
+    background-color: black;
+    border-radius: 5px;
+    color: aliceblue;
+    padding-top: 30px;
+    padding-left: 20px;
+
+    
+}
+
+.container>.top>.card>.box>.btt{
+    width: 60%;
+    height: 40%;
+    border-radius: 10px;
+    padding-top: 20px;
+    color: orange;
+}
+
+
+
+
+.container>.top>.card>.box-1{
+    width: 30%;
+    height: 100%;
+    background-color:white;
+    border-radius: 5px;
+    padding-left: 7px;
+    
+}
+
+.container>.top>.card>.box-1 img{
+    width: 50%;
+    height: 50%;
+}
+
+.container>.top>.bottom{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 10px;
+}
+
+.container>.top>.bottom>.box-2{
+    width: 28%;
+    height: 100%;
+    background-color: white;
+    border-radius: 5px;
+    padding-left: 8px;
+}
+
+.container>.top>.bottom>.box-2 img{
+    width: 50%;
+    height: 50%;
+    
+}
+
+.container>.top>.bottom>.box-3{
+    width: 30%;
+    height: 100%;
+    background-color: white;
+    border-radius: 5px;
+    padding-left: 7px;
+}
+
+.container>.top>.bottom>.box-3 img{
+    width: 50%;
+    height: 50%;
+}
+
+.container>.top>.bottom>.box-4{
+    width: 30%;
+    height: 100%;
+    background-color: white;
+    border-radius: 5px;
+    padding-left: 7px;
+}
+
+.container>.top>.bottom>.box-4 img{
+    width: 50%;
+    height: 50%;
+}
+
+
+
+
+
+

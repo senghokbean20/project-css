@@ -1,0 +1,29 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    height: 200vh;
+}
+
+.box{
+    width: 150px;
+    height: 150px;
+    background-color: aqua;
+    /* position: sticky; */
+    /* top: 0; */
+    position: relative;
+    left: 10%;
+    /* position: fixed;  */
+    /* = rut jol pi krom */
+}
+
+.box2{
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    
+}
+
